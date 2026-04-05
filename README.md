@@ -54,7 +54,7 @@ I enjoy building software systems and exploring **AI-based solutions** through p
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/omidhabib  
-- LinkedIn: (linkedin link ekleyebilirsin)
+- LinkedIn: https://www.linkedin.com/in/omid-habibi-09352b326/
 
 ---
 
